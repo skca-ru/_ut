@@ -1,0 +1,34 @@
+{
+  "type": "base64",
+  "header": [
+    [
+      "1",
+      [
+        "2",
+        "1",
+        [
+          "0",
+          [
+            "0",
+            "0",
+            "в отдельном файле"
+          ],
+          "\"OpenIn1Cv8Fast\"",
+          [
+            "1",
+            "\"ru\"",
+            "\"Open in1cv8 fast\""
+          ],
+          "\"\""
+        ]
+      ],
+      "0"
+    ]
+  ],
+  "name": "OpenIn1Cv8Fast",
+  "name2": {
+    "ru": "Open in1cv8 fast"
+  },
+  "comment": "",
+  "obj_version": "2"
+}

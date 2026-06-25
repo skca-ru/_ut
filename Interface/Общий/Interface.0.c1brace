@@ -1,0 +1,1466 @@
+﻿{3,
+{5,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,1284,0,48,
+{7,f7b31b51-5ff4-4fbe-876a-7e82501b02bf,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,606fc94b-a57e-4c84-942e-7965c08acb17,203562fd-7bf3-46fb-8604-c3cc5a1bd885,0,0,1,
+{"U"},
+{1,0,a08d62c1-05ba-4523-8c38-f23d208fe441,5,1},1,
+{1,"Обработка.СсылкиНаИнструкции: Открыть обработку",
+{1,1,
+{"ru","Ссылки на инструкции"}
+},
+{1,1,
+{"ru","Ссылки на инструкции"}
+},
+{1,1,
+{"ru","Открыть обработку Ссылки на инструкции"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},0,0},
+{7,a163ead9-8c6e-4e48-9931-70b0363731cb,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,15dc991a-293d-4884-8c16-5b043f2cb6f8,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.МенеджерНТТ: Переключить интерфейс",
+{1,1,
+{"ru","Менеджер НТТ (41 км)"}
+},
+{1,1,
+{"ru","Менеджер НТТ (41 км)"}
+},
+{1,1,
+{"ru","Переключить интерфейс Менеджер НТТ (41 км)"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},0,0},
+{7,6c13e4d9-e4b6-4073-86c0-9126fdf5edf1,1,c93a51ed-b2d1-47f1-948d-38373f8710af,
+{4,b78f2e80-ec68-11d4-9dcf-0050bae2bc79,54,
+{1,2e1,b78f2e80-ec68-11d4-9dcf-0050bae2bc79,1,0},0,0},0,0},
+{7,5e81b629-06b4-4b51-b860-d9435b3063bb,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,4df41b9f-488f-41d1-999e-84cb13d6df9f,203562fd-7bf3-46fb-8604-c3cc5a1bd885,0,0,1,
+{"#",157fa490-4ce9-11d4-9415-008048da11f9,
+{1,40fa0046-5925-4fa2-b5a2-49e56b8cccb8}
+},
+{1,0,a08d62c1-05ba-4523-8c38-f23d208fe441,5,1},1,
+{1,"Обработка.CRM_СтартСистемы: Открыть обработку",
+{1,1,
+{"ru","Старт системы"}
+},
+{1,1,
+{"ru","Старт системы"}
+},
+{1,1,
+{"ru","Открыть обработку Старт системы"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},6,
+{1,1,
+{"ru","Описание обновлений CRM"}
+},
+{1,1,
+{"ru","Описание обновлений CRM"}
+},0},
+{7,82e5bce9-4b89-4f73-b18d-e33f337c0e06,1,c93a51ed-b2d1-47f1-948d-38373f8710af,
+{4,b78f2e80-ec68-11d4-9dcf-0050bae2bc79,50,
+{1,1,b78f2e80-ec68-11d4-9dcf-0050bae2bc79,1,0},0,0},0,0},
+{7,0c6e7a14-bec8-46c7-8034-67a064816325,1,c93a51ed-b2d1-47f1-948d-38373f8710af,
+{4,b78f2e80-ec68-11d4-9dcf-0050bae2bc79,52,
+{1,18,b78f2e80-ec68-11d4-9dcf-0050bae2bc79,1,0},0,0},0,0},
+{7,98721f94-1e78-4d07-b8d6-6eea3ab4785f,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,ac0bdd4d-e7a8-4adb-bfec-ce63a2ded22a,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.ГлавныйБухгалтер: Переключить интерфейс",
+{1,1,
+{"ru","Главный бухгалтер"}
+},
+{1,1,
+{"ru","Главный бухгалтер"}
+},
+{1,1,
+{"ru","Переключить интерфейс Главный бухгалтер"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},0,0},
+{7,4efa3ab0-fbea-4812-89ec-71c7837613c8,1,c93a51ed-b2d1-47f1-948d-38373f8710af,
+{4,b78f2e80-ec68-11d4-9dcf-0050bae2bc79,53,
+{1,19,b78f2e80-ec68-11d4-9dcf-0050bae2bc79,1,0},0,0},0,0},
+{7,cbbb9a95-6feb-4158-b042-04104b3bb239,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,c4a04379-cd4c-441e-9122-8c57a48979ee,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.ПолныеПрава: Переключить интерфейс",
+{1,1,
+{"ru","Полные права"}
+},
+{1,1,
+{"ru","Полные права"}
+},
+{1,1,
+{"ru","Переключить интерфейс Полные права"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},3,
+{1,1,
+{"ru","Полный"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},0},
+{7,bdc5b28b-b619-4b7c-ad38-a9d5995c051d,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,ae28dec5-3a74-420b-9b52-e256ea2b9a5b,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.СтаршийБухгалтерАудит: Переключить интерфейс",
+{1,1,
+{"ru","Старший бухгалтер аудит"}
+},
+{1,1,
+{"ru","Старший бухгалтер аудит"}
+},
+{1,1,
+{"ru","Переключить интерфейс Старший бухгалтер аудит"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},0,0},
+{7,0df95db3-82ca-4ce7-8680-7e20fefe06ad,1,abde0c9a-18a6-4e0c-bbaa-af26b911b3e6,
+{1,9d0a2e40-b978-11d4-84b6-008048da06df,0},0,0},
+{7,c1c2234c-4c12-48cd-a12d-a0f564998ad1,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,3933120b-e25b-4bc9-8820-8aaf0c786327,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.СтаршийБухгалтер: Переключить интерфейс",
+{1,1,
+{"ru","Старший бухгалтер"}
+},
+{1,1,
+{"ru","Старший бухгалтер"}
+},
+{1,1,
+{"ru","Переключить интерфейс Старший бухгалтер"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},0,0},
+{7,fd7e6925-e67c-43d3-ba86-6e23146ed8f4,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,8faa63ec-8e4f-4336-8283-36f35dfbc6fe,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.Бухгалтер: Переключить интерфейс",
+{1,1,
+{"ru","Бухгалтер"}
+},
+{1,1,
+{"ru","Бухгалтер"}
+},
+{1,1,
+{"ru","Переключить интерфейс Бухгалтер"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},0,0},
+{7,8f8aca49-d9f3-46f9-89b1-cf11c5ea3ca2,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,77315674-f960-4b87-880b-7fd96c468d47,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.Кассир: Переключить интерфейс",
+{1,1,
+{"ru","Кассир"}
+},
+{1,1,
+{"ru","Кассир"}
+},
+{1,1,
+{"ru","Переключить интерфейс Кассир"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},1,
+{4,3,
+{0},"",-1,-1,0,
+{
+{#base64:Qk3mBAAAAAAAAOYDAAAoAAAAEAAAABAAAAABAAgAAAAAAAABAAASCwAAEgsAAOwA
+AAAAAAAAAAAAADMAAABmAAAAmQAAAMwAAAD/AAAAADMAADMzAABmMwAAmTMAAMwz
+AAD/MwAAAGYAADNmAABmZgAAmWYAAMxmAAD/ZgAAAJkAADOZAABmmQAAmZkAAMyZ
+AAD/mQAAAMwAADPMAABmzAAAmcwAAMzMAAD/zAAAAP8AADP/AABm/wAAmf8AAMz/
+AAD//wAAAAAzADMAMwBmADMAmQAzAMwAMwD/ADMAADMzADMzMwBmMzMAmTMzAMwz
+MwD/MzMAAGYzADNmMwBmZjMAmWYzAMxmMwD/ZjMAAJkzADOZMwBmmTMAmZkzAMyZ
+MwD/mTMAAMwzADPMMwBmzDMAmcwzAMzMMwD/zDMAAP8zADP/MwBm/zMAmf8zAMz/
+MwD//zMAAABmADMAZgBmAGYAmQBmAMwAZgD/AGYAADNmADMzZgBmM2YAmTNmAMwz
+ZgD/M2YAAGZmADNmZgBmZmYAmWZmAMxmZgD/ZmYAAJlmADOZZgBmmWYAmZlmAMyZ
+ZgD/mWYAAMxmADPMZgBmzGYAmcxmAMzMZgD/zGYAAP9mADP/ZgBm/2YAmf9mAMz/
+ZgD//2YAAACZADMAmQBmAJkAmQCZAMwAmQD/AJkAADOZADMzmQBmM5kAmTOZAMwz
+mQD/M5kAAGaZADNmmQBmZpkAmWaZAMxmmQD/ZpkAAJmZADOZmQBmmZkAmZmZAMyZ
+mQD/mZkAAMyZADPMmQBmzJkAmcyZAMzMmQD/zJkAAP+ZADP/mQBm/5kAmf+ZAMz/
+mQD//5kAAADMADMAzABmAMwAmQDMAMwAzAD/AMwAADPMADMzzABmM8wAmTPMAMwz
+zAD/M8wAAGbMADNmzABmZswAmWbMAMxmzAD/ZswAAJnMADOZzABmmcwAmZnMAMyZ
+zAD/mcwAAMzMADPMzABmzMwAmczMAMzMzAD/zMwAAP/MADP/zABm/8wAmf/MAMz/
+zAD//8wAAAD/ADMA/wBmAP8AmQD/AMwA/wD/AP8AADP/ADMz/wBmM/8AmTP/AMwz
+/wD/M/8AAGb/ADNm/wBmZv8AmWb/AMxm/wD/Zv8AAJn/ADOZ/wBmmf8AmZn/AMyZ
+/wD/mf8AAMz/ADPM/wBmzP8Amcz/AMzM/wD/zP8AAP//ADP//wBm//8Amf//AMz/
+/wD///8AAAAAAA0NDQAaGhoAKCgoADU1NQBDQ0MAUFBQAF1dXQBra2sAeHh4AIaG
+hgCTk5MAoaGhAK6urgC7u7sAycnJANbW1gDk5OQA8fHxAP///wC5eU9PT09PT09P
+T09PT3m5edfX19fX19fX19fX19fXeU/XT09P109PT9dPT0/X109P19fX19fX19fX
+19fX19dPT9dPT0/XT09P109PT9fXT0/X19fX19fX19fX19fX109P109PT9dPT0/X
+19ej19dPT9fX19fX19fX19fXedfXT0/X16PX109PT9fX13nX109P19d519fX19fX
+19d519dPT9fXedfX19fX19fXedfXT0/X13nX19fX19fX16PX109P19d519fX19fX
+16PX19dPT9fXeXl5eXl5eaPX19fXT3nX19fX19fX19fX19fX13m5eU9PT09PT09P
+T09PT3m5}
+},0,""},0},
+{7,bb8d5e34-4aa6-433e-bb80-05882e32eaf4,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,fc5a0915-6ba7-4ad8-862e-6cf11867d3c7,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.СтаршийМенеджер: Переключить интерфейс",
+{1,1,
+{"ru","Старший менеджер"}
+},
+{1,1,
+{"ru","Старший менеджер"}
+},
+{1,1,
+{"ru","Переключить интерфейс Старший менеджер"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},7,
+{1,1,
+{"ru","Старший менеджер  (продажи)"}
+},
+{1,1,
+{"ru","Переключить интерфейс Старший менеджер  (продажи)"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},0},
+{7,8146f374-4e99-4152-ac1d-8bd1df32cf19,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,671d0973-a6e6-4b72-ab77-740a65c263eb,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.КоммерческийДиректор: Переключить интерфейс",
+{1,1,
+{"ru","Коммерческий директор"}
+},
+{1,1,
+{"ru","Коммерческий директор"}
+},
+{1,1,
+{"ru","Переключить интерфейс Коммерческий директор"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},3,
+{1,1,
+{"ru","Коммерческий директор"}
+},
+{4,3,
+{0},"",-1,-1,0,
+{
+{#base64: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
+wAABdZDVMOMwCgAAAABJRU5ErkJggg==}
+},0,""},0},
+{7,be472804-03d9-4ae0-ad15-022d2763119e,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,801a023a-bcba-4584-8653-c4630c20ee28,203562fd-7bf3-46fb-8604-c3cc5a1bd885,0,0,1,
+{"U"},
+{1,0,a08d62c1-05ba-4523-8c38-f23d208fe441,5,1},1,
+{1,"Обработка.БыстроеОсвоение: Открыть обработку",
+{1,1,
+{"ru","Быстрое освоение"}
+},
+{1,1,
+{"ru","Быстрое освоение"}
+},
+{1,1,
+{"ru","Открыть обработку Быстрое освоение"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},0,0},
+{7,c2f10044-35cf-4ba2-b51c-5bea74692472,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,99dcaf31-acc2-497a-a67c-c0555f23e623,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.РуководительОтдела: Переключить интерфейс",
+{1,1,
+{"ru","Руководитель отдела"}
+},
+{1,1,
+{"ru","Руководитель отдела"}
+},
+{1,1,
+{"ru","Переключить интерфейс Руководитель отдела"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},1,
+{4,3,
+{0},"",-1,-1,0,
+{
+{#base64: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}
+},0,""},0},
+{7,65684ddb-25fe-422e-9de1-2bdef7016a8c,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,e56c8a23-3ac5-4a76-a333-8d4db7061f44,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.МенеджерСклада: Переключить интерфейс",
+{1,1,
+{"ru","Менеджер склада"}
+},
+{1,1,
+{"ru","Менеджер склада"}
+},
+{1,1,
+{"ru","Переключить интерфейс Менеджер склада"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},0,0},
+{7,ca38f5db-cd8e-4449-b240-199f18a56c3f,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,e81ef7f7-1de4-4dec-b641-cee622b0eccd,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.МЕНЕДЖЕР: Переключить интерфейс",
+{1,1,
+{"ru","МЕНЕДЖЕР"}
+},
+{1,1,
+{"ru","МЕНЕДЖЕР"}
+},
+{1,1,
+{"ru","Переключить интерфейс МЕНЕДЖЕР"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},7,
+{1,1,
+{"ru","Менеджер"}
+},
+{1,1,
+{"ru","Переключить интерфейс Менеджер оператор (продажи)"}
+},
+{4,3,
+{0},"",-1,-1,0,
+{
+{#base64:Qk3mBAAAAAAAAOYDAAAoAAAAEAAAABAAAAABAAgAAAAAAAABAAASCwAAEgsAAOwA
+AAAAAAAAAAAAADMAAABmAAAAmQAAAMwAAAD/AAAAADMAADMzAABmMwAAmTMAAMwz
+AAD/MwAAAGYAADNmAABmZgAAmWYAAMxmAAD/ZgAAAJkAADOZAABmmQAAmZkAAMyZ
+AAD/mQAAAMwAADPMAABmzAAAmcwAAMzMAAD/zAAAAP8AADP/AABm/wAAmf8AAMz/
+AAD//wAAAAAzADMAMwBmADMAmQAzAMwAMwD/ADMAADMzADMzMwBmMzMAmTMzAMwz
+MwD/MzMAAGYzADNmMwBmZjMAmWYzAMxmMwD/ZjMAAJkzADOZMwBmmTMAmZkzAMyZ
+MwD/mTMAAMwzADPMMwBmzDMAmcwzAMzMMwD/zDMAAP8zADP/MwBm/zMAmf8zAMz/
+MwD//zMAAABmADMAZgBmAGYAmQBmAMwAZgD/AGYAADNmADMzZgBmM2YAmTNmAMwz
+ZgD/M2YAAGZmADNmZgBmZmYAmWZmAMxmZgD/ZmYAAJlmADOZZgBmmWYAmZlmAMyZ
+ZgD/mWYAAMxmADPMZgBmzGYAmcxmAMzMZgD/zGYAAP9mADP/ZgBm/2YAmf9mAMz/
+ZgD//2YAAACZADMAmQBmAJkAmQCZAMwAmQD/AJkAADOZADMzmQBmM5kAmTOZAMwz
+mQD/M5kAAGaZADNmmQBmZpkAmWaZAMxmmQD/ZpkAAJmZADOZmQBmmZkAmZmZAMyZ
+mQD/mZkAAMyZADPMmQBmzJkAmcyZAMzMmQD/zJkAAP+ZADP/mQBm/5kAmf+ZAMz/
+mQD//5kAAADMADMAzABmAMwAmQDMAMwAzAD/AMwAADPMADMzzABmM8wAmTPMAMwz
+zAD/M8wAAGbMADNmzABmZswAmWbMAMxmzAD/ZswAAJnMADOZzABmmcwAmZnMAMyZ
+zAD/mcwAAMzMADPMzABmzMwAmczMAMzMzAD/zMwAAP/MADP/zABm/8wAmf/MAMz/
+zAD//8wAAAD/ADMA/wBmAP8AmQD/AMwA/wD/AP8AADP/ADMz/wBmM/8AmTP/AMwz
+/wD/M/8AAGb/ADNm/wBmZv8AmWb/AMxm/wD/Zv8AAJn/ADOZ/wBmmf8AmZn/AMyZ
+/wD/mf8AAMz/ADPM/wBmzP8Amcz/AMzM/wD/zP8AAP//ADP//wBm//8Amf//AMz/
+/wD///8AAAAAAA0NDQAaGhoAKCgoADU1NQBDQ0MAUFBQAF1dXQBra2sAeHh4AIaG
+hgCTk5MAoaGhAK6urgC7u7sAycnJANbW1gDk5OQA8fHxAP///wC5eU9PT09PT09P
+T09PT3m5edfX19fX19fX19fX19fXeU/XT09Po09PT9fX19fX109P109PT6NPT0/X
+T9fX19dPT9dPT0+jT09P109P19fXT0/XeXl5o3l5eddPT0/X109P109PT6NPT0/X
+T09PT9dPT9dPT0+jT09P109PT9fXT0/XT09Po09PT9dPT9fX109P19ej13nX19fX
+T9fX19dPT9fXedejo9fX19fXo9fXT0/X13nX13nX19fX16PX109P19d519fX19fX
+16PX19dPT9fXeXl5eXl5eaPX19fXT3nX19fX19fX19fX19fX13m5eU9PT09PT09P
+T09PT3m5}
+},0,""},0},
+{7,39787802-9657-461d-a84d-2d0e26b398ca,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,e09f1493-c498-4585-9aea-aad9a08411a2,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.МенеджерОператор: Переключить интерфейс",
+{1,1,
+{"ru","Менеджер оператор"}
+},
+{1,1,
+{"ru","Менеджер оператор"}
+},
+{1,1,
+{"ru","Переключить интерфейс Менеджер оператор"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},7,
+{1,1,
+{"ru","Менеджер"}
+},
+{1,1,
+{"ru","Переключить интерфейс Менеджер оператор (продажи)"}
+},
+{4,3,
+{0},"",-1,-1,0,
+{
+{#base64:Qk3mBAAAAAAAAOYDAAAoAAAAEAAAABAAAAABAAgAAAAAAAABAAASCwAAEgsAAOwA
+AAAAAAAAAAAAADMAAABmAAAAmQAAAMwAAAD/AAAAADMAADMzAABmMwAAmTMAAMwz
+AAD/MwAAAGYAADNmAABmZgAAmWYAAMxmAAD/ZgAAAJkAADOZAABmmQAAmZkAAMyZ
+AAD/mQAAAMwAADPMAABmzAAAmcwAAMzMAAD/zAAAAP8AADP/AABm/wAAmf8AAMz/
+AAD//wAAAAAzADMAMwBmADMAmQAzAMwAMwD/ADMAADMzADMzMwBmMzMAmTMzAMwz
+MwD/MzMAAGYzADNmMwBmZjMAmWYzAMxmMwD/ZjMAAJkzADOZMwBmmTMAmZkzAMyZ
+MwD/mTMAAMwzADPMMwBmzDMAmcwzAMzMMwD/zDMAAP8zADP/MwBm/zMAmf8zAMz/
+MwD//zMAAABmADMAZgBmAGYAmQBmAMwAZgD/AGYAADNmADMzZgBmM2YAmTNmAMwz
+ZgD/M2YAAGZmADNmZgBmZmYAmWZmAMxmZgD/ZmYAAJlmADOZZgBmmWYAmZlmAMyZ
+ZgD/mWYAAMxmADPMZgBmzGYAmcxmAMzMZgD/zGYAAP9mADP/ZgBm/2YAmf9mAMz/
+ZgD//2YAAACZADMAmQBmAJkAmQCZAMwAmQD/AJkAADOZADMzmQBmM5kAmTOZAMwz
+mQD/M5kAAGaZADNmmQBmZpkAmWaZAMxmmQD/ZpkAAJmZADOZmQBmmZkAmZmZAMyZ
+mQD/mZkAAMyZADPMmQBmzJkAmcyZAMzMmQD/zJkAAP+ZADP/mQBm/5kAmf+ZAMz/
+mQD//5kAAADMADMAzABmAMwAmQDMAMwAzAD/AMwAADPMADMzzABmM8wAmTPMAMwz
+zAD/M8wAAGbMADNmzABmZswAmWbMAMxmzAD/ZswAAJnMADOZzABmmcwAmZnMAMyZ
+zAD/mcwAAMzMADPMzABmzMwAmczMAMzMzAD/zMwAAP/MADP/zABm/8wAmf/MAMz/
+zAD//8wAAAD/ADMA/wBmAP8AmQD/AMwA/wD/AP8AADP/ADMz/wBmM/8AmTP/AMwz
+/wD/M/8AAGb/ADNm/wBmZv8AmWb/AMxm/wD/Zv8AAJn/ADOZ/wBmmf8AmZn/AMyZ
+/wD/mf8AAMz/ADPM/wBmzP8Amcz/AMzM/wD/zP8AAP//ADP//wBm//8Amf//AMz/
+/wD///8AAAAAAA0NDQAaGhoAKCgoADU1NQBDQ0MAUFBQAF1dXQBra2sAeHh4AIaG
+hgCTk5MAoaGhAK6urgC7u7sAycnJANbW1gDk5OQA8fHxAP///wC5eU9PT09PT09P
+T09PT3m5edfX19fX19fX19fX19fXeU/XT09Po09PT9fX19fX109P109PT6NPT0/X
+T9fX19dPT9dPT0+jT09P109P19fXT0/XeXl5o3l5eddPT0/X109P109PT6NPT0/X
+T09PT9dPT9dPT0+jT09P109PT9fXT0/XT09Po09PT9dPT9fX109P19ej13nX19fX
+T9fX19dPT9fXedejo9fX19fXo9fXT0/X13nX13nX19fX16PX109P19d519fX19fX
+16PX19dPT9fXeXl5eXl5eaPX19fXT3nX19fX19fX19fX19fX13m5eU9PT09PT09P
+T09PT3m5}
+},0,""},0},
+{7,f3a855ab-2bac-4ece-985d-9b3c73c87936,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,5e050033-b918-4155-94b3-b45a3d9d09c1,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.CRM_РуководительПРОФ: Переключить интерфейс",
+{1,1,
+{"ru","Руководитель ПРОФ"}
+},
+{1,1,
+{"ru","Руководитель ПРОФ"}
+},
+{1,1,
+{"ru","Переключить интерфейс Руководитель ПРОФ"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},0,0},
+{7,79374eab-9261-436d-96a8-e9bc4d796b4f,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,23f675b7-d46e-4d1f-bd7b-f1b9b4b3593a,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.МенеджерНТТНачальник: Переключить интерфейс",
+{1,1,
+{"ru","Менеджер НТТ (41 км) Начальник"}
+},
+{1,1,
+{"ru","Менеджер НТТ (41 км) Начальник"}
+},
+{1,1,
+{"ru","Переключить интерфейс Менеджер НТТ (41 км) Начальник"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},0,0},
+{7,071b8026-bc32-458c-8d16-7dff037ff459,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,be76d432-8259-4b1b-951c-d79e32a103fe,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.МенеджерНТТ_ВнешнийКонтрагент: Переключить интерфейс",
+{1,1,
+{"ru","Менеджер НТТ (Внешний контрагент)"}
+},
+{1,1,
+{"ru","Менеджер НТТ (Внешний контрагент)"}
+},
+{1,1,
+{"ru","Переключить интерфейс Менеджер НТТ (Внешний контрагент)"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},0,0},
+{7,e4fb5c96-1db8-49e6-b8c9-6a4ba9cc4d7e,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,76372e6d-1db0-4aff-b695-f5cee3faf513,c29f8840-2b63-11d6-a3c7-0050bae0a776,0,0,1,
+{"U"},
+{1,0,a08d62c1-05ba-4523-8c38-f23d208fe441,4,1},1,
+{1,"Отчет.СписокЗадач: Открыть отчет",
+{1,1,
+{"ru","Список задач"}
+},
+{1,1,
+{"ru","Список задач"}
+},
+{1,1,
+{"ru","Открыть отчет Список задач"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},0,0},
+{7,601335d6-5111-493c-b875-6b7c019a2879,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,45b469d4-b1e3-4c47-aa0e-e96d5507e540,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.НачальникОтделаЗакупок: Переключить интерфейс",
+{1,1,
+{"ru","Начальник отдела закупок"}
+},
+{1,1,
+{"ru","Начальник отдела закупок"}
+},
+{1,1,
+{"ru","Переключить интерфейс Начальник отдела закупок"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},1,
+{4,3,
+{0},"",-1,-1,0,
+{
+{#base64:Qk3mBAAAAAAAAOYDAAAoAAAAEAAAABAAAAABAAgAAAAAAAABAAASCwAAEgsAAOwA
+AAAAAAAAAAAAADMAAABmAAAAmQAAAMwAAAD/AAAAADMAADMzAABmMwAAmTMAAMwz
+AAD/MwAAAGYAADNmAABmZgAAmWYAAMxmAAD/ZgAAAJkAADOZAABmmQAAmZkAAMyZ
+AAD/mQAAAMwAADPMAABmzAAAmcwAAMzMAAD/zAAAAP8AADP/AABm/wAAmf8AAMz/
+AAD//wAAAAAzADMAMwBmADMAmQAzAMwAMwD/ADMAADMzADMzMwBmMzMAmTMzAMwz
+MwD/MzMAAGYzADNmMwBmZjMAmWYzAMxmMwD/ZjMAAJkzADOZMwBmmTMAmZkzAMyZ
+MwD/mTMAAMwzADPMMwBmzDMAmcwzAMzMMwD/zDMAAP8zADP/MwBm/zMAmf8zAMz/
+MwD//zMAAABmADMAZgBmAGYAmQBmAMwAZgD/AGYAADNmADMzZgBmM2YAmTNmAMwz
+ZgD/M2YAAGZmADNmZgBmZmYAmWZmAMxmZgD/ZmYAAJlmADOZZgBmmWYAmZlmAMyZ
+ZgD/mWYAAMxmADPMZgBmzGYAmcxmAMzMZgD/zGYAAP9mADP/ZgBm/2YAmf9mAMz/
+ZgD//2YAAACZADMAmQBmAJkAmQCZAMwAmQD/AJkAADOZADMzmQBmM5kAmTOZAMwz
+mQD/M5kAAGaZADNmmQBmZpkAmWaZAMxmmQD/ZpkAAJmZADOZmQBmmZkAmZmZAMyZ
+mQD/mZkAAMyZADPMmQBmzJkAmcyZAMzMmQD/zJkAAP+ZADP/mQBm/5kAmf+ZAMz/
+mQD//5kAAADMADMAzABmAMwAmQDMAMwAzAD/AMwAADPMADMzzABmM8wAmTPMAMwz
+zAD/M8wAAGbMADNmzABmZswAmWbMAMxmzAD/ZswAAJnMADOZzABmmcwAmZnMAMyZ
+zAD/mcwAAMzMADPMzABmzMwAmczMAMzMzAD/zMwAAP/MADP/zABm/8wAmf/MAMz/
+zAD//8wAAAD/ADMA/wBmAP8AmQD/AMwA/wD/AP8AADP/ADMz/wBmM/8AmTP/AMwz
+/wD/M/8AAGb/ADNm/wBmZv8AmWb/AMxm/wD/Zv8AAJn/ADOZ/wBmmf8AmZn/AMyZ
+/wD/mf8AAMz/ADPM/wBmzP8Amcz/AMzM/wD/zP8AAP//ADP//wBm//8Amf//AMz/
+/wD///8AAAAAAA0NDQAaGhoAKCgoADU1NQBDQ0MAUFBQAF1dXQBra2sAeHh4AIaG
+hgCTk5MAoaGhAK6urgC7u7sAycnJANbW1gDk5OQA8fHxAP///wC5eU9PT09PT09P
+T09PT3m5edfX19fX19fX19fX19fXeU/X19fXT0/X109P19dPT09P10/X13lP19d5
+T9fXeU9PT9dPT9fX19fX19fX19fXT0/XT09P19dPT9fXT0/X109P109PT0/XeU/X
+13lP19dPT9dPT0/X19fX19fX19fXT0/XT0/X19fX109P16PX109P10/X19fX19d5
+T9d519dPT9fXo9fX19fX19fXedfXT0/X13nX19fX19fX16PX109P19d519fX19fX
+16PX19dPT9fXeXl5eXl5eaPX19fXT3nX19fX19fX19fX19fX13m5eU9PT09PT09P
+T09PT3m5}
+},0,""},0},
+{7,b81f5ba3-f821-4400-bde4-5b610e98016f,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,3c78044a-1baf-4367-abc4-ca65e8048b48,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.МенеджерЗакупокСтар: Переключить интерфейс",
+{1,1,
+{"ru","Менеджер закупок стар"}
+},
+{1,1,
+{"ru","Менеджер закупок стар"}
+},
+{1,1,
+{"ru","Переключить интерфейс Менеджер закупок стар"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},3,
+{1,1,
+{"ru","Менеджер закупок старший"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},0},
+{7,cfa4591e-5646-4488-ae3c-5ec92de66133,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,cbe6a475-e7d1-4900-b67e-beaf1951f58c,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.НачальникОргОтдела: Переключить интерфейс",
+{1,1,
+{"ru","Начальник организационного отдела"}
+},
+{1,1,
+{"ru","Начальник организационного отдела"}
+},
+{1,1,
+{"ru","Переключить интерфейс Начальник организационного отдела"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},0,0},
+{7,6522585e-8512-412e-ace1-59445a505b27,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,6ec9136a-0326-4453-8dce-09fd0164886a,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.МенеджерЗакупок: Переключить интерфейс",
+{1,1,
+{"ru","Менеджер закупок"}
+},
+{1,1,
+{"ru","Менеджер закупок"}
+},
+{1,1,
+{"ru","Переключить интерфейс Менеджер закупок"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},1,
+{4,0,
+{0},"",-1,-1,1,0,""},0},
+{7,e2bf71dc-cd5e-47b9-bbf8-d420cba418df,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,c1988ac9-f669-4a1c-8e61-2841ec877812,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.НачальникСклада: Переключить интерфейс",
+{1,1,
+{"ru","Начальник склада"}
+},
+{1,1,
+{"ru","Начальник склада"}
+},
+{1,1,
+{"ru","Переключить интерфейс Начальник склада"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},1,
+{4,3,
+{0},"",-1,-1,0,
+{
+{#base64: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
+wAABdZDVMOMwCgAAAABJRU5ErkJggg==}
+},0,""},0},
+{7,f805b610-c405-421b-9717-4448741531eb,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,061076d3-d341-4680-8e11-edac7e63dd41,7fad1973-8f65-4eb1-a285-71a48ca2d01f,1,0,1,
+{"U"},
+{1,0,a08d62c1-05ba-4523-8c38-f23d208fe441,2,1},1,
+{1,"Документ.ЖурналРегистрацииИзменений: Открыть список документов",
+{1,1,
+{"ru","Журнал регистрации изменений"}
+},
+{1,1,
+{"ru","Список документов Журнал регистрации изменений"}
+},
+{1,1,
+{"ru","Открыть список документов Журнал регистрации изменений"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},0,0},
+{7,2da00750-dcc8-4e39-a5b9-425dce11ec27,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,fcf9e74d-6453-43ab-a12e-6f0c8902ccf5,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.МенеджерСкладаЛогист: Переключить интерфейс",
+{1,1,
+{"ru","Менеджер склада логист"}
+},
+{1,1,
+{"ru","Менеджер склада логист"}
+},
+{1,1,
+{"ru","Переключить интерфейс Менеджер склада логист"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},0,0},
+{7,e3a65752-db38-4682-8bad-4d8acad9f264,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,1fa4fe09-416f-4c39-962b-11a965632d7d,31d64ca0-f642-11d5-a3c7-0050bae0a776,0,0,1,
+{"U"},
+{1,0,a08d62c1-05ba-4523-8c38-f23d208fe441,1,0},1,
+{1,"РегистрСведений.CRM_Напоминания: Открыть регистр сведений",
+{1,1,
+{"ru","Напоминания"}
+},
+{1,1,
+{"ru","Напоминания"}
+},
+{1,1,
+{"ru","Открыть регистр сведений Напоминания"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},1,
+{4,1,
+{0,01ed7f7c-7a0f-4578-a22b-c67a506f1e52},"",12,13,1,0,""},0},
+{7,bdd4ef52-983b-48de-b405-5ee8238316ff,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,84e2477d-30dd-4693-85d6-8f295eaa9c00,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.НачальникОтделаМаркетинга: Переключить интерфейс",
+{1,1,
+{"ru","Начальник отдела маркетинга"}
+},
+{1,1,
+{"ru","Начальник отдела маркетинга"}
+},
+{1,1,
+{"ru","Переключить интерфейс Начальник отдела маркетинга"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},1,
+{4,1,
+{0,5a8acc20-75a7-4851-afed-e31d0977d66b},"",4,2,1,0,""},0},
+{7,3752f63e-e332-44a4-9ada-10e4cb946c50,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,f8d8a21f-ea4b-42f7-9666-2317b9c9284b,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.CRM_Руководитель: Переключить интерфейс",
+{1,1,
+{"ru","Руководитель"}
+},
+{1,1,
+{"ru","Руководитель"}
+},
+{1,1,
+{"ru","Переключить интерфейс Руководитель"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},0,0},
+{7,d0ff52bf-f13f-4bf7-b462-1f3e97c6535d,1,abde0c9a-18a6-4e0c-bbaa-af26b911b3e6,
+{1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,564},6,
+{1,1,
+{"ru","Переключить интерфейс"}
+},
+{1,1,
+{"ru","Переключить интерфейс"}
+},0},
+{7,0607babf-4d4a-4ba6-8110-2aceaeee3dd4,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,888106a1-1328-44a0-a892-4f0b386d6e15,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.CRM_Менеджер: Переключить интерфейс",
+{1,1,
+{"ru","Менеджер"}
+},
+{1,1,
+{"ru","Менеджер"}
+},
+{1,1,
+{"ru","Переключить интерфейс Менеджер"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},0,0},
+{7,fe75da08-1597-4292-beca-73d6cc64c889,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,b2b3d645-8ce2-495a-8f69-b18e99da5a38,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.CRM_МенеджерПРОФ: Переключить интерфейс",
+{1,1,
+{"ru","Менеджер ПРОФ"}
+},
+{1,1,
+{"ru","Менеджер ПРОФ"}
+},
+{1,1,
+{"ru","Переключить интерфейс Менеджер ПРОФ"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},0,0},
+{7,12f9947b-af6d-457c-afbb-9931192ce4f0,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,f88ed0fc-e119-4003-b00d-6b897a325caa,f4785539-c5fb-40da-90be-b235496ec9aa,0,0,1,
+{"U"},
+{1,0,a08d62c1-05ba-4523-8c38-f23d208fe441,1,1},1,
+{1,"Справочник.CRM_БазаЗнаний: Открыть справочник",
+{1,1,
+{"ru","База знаний"}
+},
+{1,1,
+{"ru","База знаний"}
+},
+{1,1,
+{"ru","Открыть справочник База знаний"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},1,
+{4,3,
+{0},"",-1,-1,0,
+{
+{#base64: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
+}
+},0,""},0},
+{7,66395c3b-9bd3-4aaf-ba06-599e61d343af,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,2a801f3d-8b9c-47a7-90d2-3c50976682df,a0bdf114-a18a-4ad9-be71-c9dfb7771ed9,0,0,0,
+{1,0,6e3fba06-9053-4d04-8308-caaf102c0ce3,6,0},1,
+{1,"Интерфейс.CRM_Полный: Переключить интерфейс",
+{1,1,
+{"ru","CRM (редакция 1.2)"}
+},
+{1,1,
+{"ru","CRM (редакция 1.2)"}
+},
+{1,1,
+{"ru","Переключить интерфейс CRM (редакция 1.2)"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},0,0},
+{7,7accf73a-6007-41dd-8f1a-3d58c533dcba,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,d3c85855-c244-438c-bde0-07c8ada7adde,203562fd-7bf3-46fb-8604-c3cc5a1bd885,0,0,1,
+{"U"},
+{1,0,a08d62c1-05ba-4523-8c38-f23d208fe441,5,1},1,
+{1,"Обработка.КалендарьЗаданийПользователю: Открыть обработку",
+{1,1,
+{"ru","Календарь заданий пользователю"}
+},
+{1,1,
+{"ru","Календарь заданий пользователю"}
+},
+{1,1,
+{"ru","Открыть обработку Календарь заданий пользователю"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},1,
+{4,3,
+{0},"",-1,-1,0,
+{
+{#base64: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
+mDYm4mdGAAAAAElFTkSuQmCC}
+},0,""},0},
+{7,865b1678-1f41-41bb-a8de-aad3256813c6,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,dab487da-a667-416a-b4b3-c3e3d1ba2bea,203562fd-7bf3-46fb-8604-c3cc5a1bd885,0,0,1,
+{"U"},
+{1,0,a08d62c1-05ba-4523-8c38-f23d208fe441,5,1},1,
+{1,"Обработка.CRM_РабочийСтол: Открыть обработку",
+{1,1,
+{"ru","Рабочий стол (CRM)"}
+},
+{1,1,
+{"ru","Рабочий стол (CRM)"}
+},
+{1,1,
+{"ru","Открыть обработку Рабочий стол (CRM)"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},7,
+{1,1,
+{"ru","Рабочий стол"}
+},
+{1,1,
+{"ru","Рабочий стол"}
+},
+{4,1,
+{0,0f366802-a73d-44b6-9ec9-8083f2317193},"",-1,-1,0,0,""},0},
+{7,35233671-4333-4162-ad4a-b3abc4a1e97c,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,dab2488e-6245-4a2b-9da3-c0cee0c2484c,203562fd-7bf3-46fb-8604-c3cc5a1bd885,0,0,1,
+{"U"},
+{1,0,a08d62c1-05ba-4523-8c38-f23d208fe441,5,1},1,
+{1,"Обработка.КонтурЭДО453: Открыть обработку",
+{1,1,
+{"ru","Контур.Диадок 453"}
+},
+{1,1,
+{"ru","Контур.Диадок 453"}
+},
+{1,1,
+{"ru","Открыть обработку Контур.Диадок 453"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},1,
+{4,1,
+{0,3b2d4b9c-cb36-49a8-8f8a-b117842738f5},"",-1,-1,1,0,""},0},
+{7,e3ac5505-4728-4bcb-a5a7-fe4cca06cd13,1,e1692cc2-605b-4535-84dd-28440238746c,
+{3,"ОткрытьОбработкуДиадок",
+{1,"ОткрытьОбработкуДиадок",
+{1,1,
+{"ru","Открыть обработку диадок"}
+},
+{1,1,
+{"ru","Открыть обработку диадок"}
+},
+{1,1,
+{"ru","Открыть обработку диадок"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},2,
+{1,1,
+{"ru","Контур.Диадок версия (4.60)"}
+},0},
+{7,37ef3941-5863-453c-a8f2-5eedc7dabd50,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,1cc14942-bd0a-467e-b2c6-9ec1c61b7ec7,203562fd-7bf3-46fb-8604-c3cc5a1bd885,0,0,1,
+{"#",157fa490-4ce9-11d4-9415-008048da11f9,
+{1,ee874ccd-02ce-4890-b50e-aef640c35201}
+},
+{1,0,a08d62c1-05ba-4523-8c38-f23d208fe441,5,1},1,
+{1,"Обработка.ПанельФункций: Открыть обработку",
+{1,1,
+{"ru","Панель функций"}
+},
+{1,1,
+{"ru","Панель функций"}
+},
+{1,1,
+{"ru","Открыть обработку Панель функций"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},5,
+{1,1,
+{"ru","Открыть ""Панель функций"""}
+},
+{4,1,
+{0,02d31579-f20f-4b9f-808e-802b0eabc809},"",15,5,1,0,""},0},
+{7,b98cbd6c-9476-4701-96c8-1ebe9f54bf36,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,3e83540b-f70d-4924-9c91-1b6672c08a09,203562fd-7bf3-46fb-8604-c3cc5a1bd885,0,0,1,
+{"U"},
+{1,0,a08d62c1-05ba-4523-8c38-f23d208fe441,5,1},1,
+{1,"Обработка.ОбновлениеИнформационнойБазы: Открыть обработку",
+{1,1,
+{"ru","Обновление информационной базы"}
+},
+{1,1,
+{"ru","Обновление информационной базы"}
+},
+{1,1,
+{"ru","Открыть обработку Обновление информационной базы"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},6,
+{1,1,
+{"ru","Дополнения к описанию"}
+},
+{1,1,
+{"ru","Дополнения к описанию"}
+},0},
+{7,1ef373e1-5006-4ada-ac70-4c72ee321713,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,61fa33bc-e585-4138-bf2f-1ac3a67d59be,203562fd-7bf3-46fb-8604-c3cc5a1bd885,0,0,1,
+{"U"},
+{1,0,a08d62c1-05ba-4523-8c38-f23d208fe441,5,1},1,
+{1,"Обработка.СтартовыйПомощник: Открыть обработку",
+{1,1,
+{"ru","Стартовый помощник"}
+},
+{1,1,
+{"ru","Стартовый помощник"}
+},
+{1,1,
+{"ru","Открыть обработку Стартовый помощник"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},0,0},
+{7,1a393100-8bf6-4b08-be38-0f58f1b74c74,1,88feaf15-7cd4-4fe8-9868-ed69cbea1957,
+{6,4c777533-5f52-4f3d-85f7-55cd43defb86,203562fd-7bf3-46fb-8604-c3cc5a1bd885,0,0,1,
+{"U"},
+{1,0,a08d62c1-05ba-4523-8c38-f23d208fe441,5,1},1,
+{1,"Обработка.ДополнительнаяИнформация: Открыть обработку",
+{1,1,
+{"ru","Дополнительная информация"}
+},
+{1,1,
+{"ru","Дополнительная информация"}
+},
+{1,1,
+{"ru","Открыть обработку Дополнительная информация"}
+},
+{4,0,
+{0},"",-1,-1,1,0,""},
+{0,0,0}
+}
+},6,
+{1,1,
+{"ru","Просмотр дополнительной информации"}
+},
+{1,1,
+{"ru","Открыть обработку ""Дополнительная информация"""}
+},0},7,
+{5,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,1,0,5,82e5bce9-4b89-4f73-b18d-e33f337c0e06,
+{8,"",0,1,
+{1,1,
+{"ru","&Файл"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,8,1,1,0,1,0,0,0,0},0c6e7a14-bec8-46c7-8034-67a064816325,
+{8,"",0,136,
+{1,1,
+{"ru","&Сервис"}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,9,18,1,0,1,0,0,0,0},4efa3ab0-fbea-4812-89ec-71c7837613c8,
+{8,"",0,1,
+{1,1,
+{"ru","&Окна"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,15,19,1,0,1,0,0,0,0},6c13e4d9-e4b6-4073-86c0-9126fdf5edf1,
+{8,"",0,3,
+{1,1,
+{"ru","Сп&равка"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,16,2e1,1,0,1,0,0,0,0},f7b31b51-5ff4-4fbe-876a-7e82501b02bf,
+{8,"Ссылки",0,1,
+{1,1,
+{"ru","Ссылки"}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,717,15,0,0,1,0,0,0,0},
+{-1,0,
+{4,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,8,0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,9,0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,15,0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,16,0}
+}
+},
+{5,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,564,0,36,cbbb9a95-6feb-4158-b042-04104b3bb239,
+{8,"Полный_ПереключитьИнтерфейс",0,4,
+{1,1,
+{"ru","Полный"}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,565,1e2,0,0,1,0,0,0,0},0df95db3-82ca-4ce7-8680-7e20fefe06ad,
+{8,"",0,4,
+{1,0},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,566,1e2,2,0,1,0,0,0,0},98721f94-1e78-4d07-b8d6-6eea3ab4785f,
+{8,"Интерфейс_ГлавныйБухгалтер_ПереключитьИнтерфейс",0,1,
+{1,1,
+{"ru","Главный бухгалтер"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,575,1e2,0,0,1,0,0,0,0},bdc5b28b-b619-4b7c-ad38-a9d5995c051d,
+{8,"Интерфейс_СтаршийБухгалтерАудит_ПереключитьИнтерфейс",0,1,
+{1,1,
+{"ru","Старший бухгалтер аудит"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,695,1e2,0,0,1,0,0,0,0},c1c2234c-4c12-48cd-a12d-a0f564998ad1,
+{8,"Интерфейс_СтаршийБухгалтер_ПереключитьИнтерфейс",0,1,
+{1,1,
+{"ru","Старший бухгалтер"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,576,1e2,0,0,1,0,0,0,0},fd7e6925-e67c-43d3-ba86-6e23146ed8f4,
+{8,"Интерфейс_Бухгалтер_ПереключитьИнтерфейс",0,1,
+{1,1,
+{"ru","Бухгалтер"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,577,1e2,0,0,1,0,0,0,0},0df95db3-82ca-4ce7-8680-7e20fefe06ad,
+{8,"",0,3,
+{1,0},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,570,1e2,2,0,1,0,0,0,0},8f8aca49-d9f3-46f9-89b1-cf11c5ea3ca2,
+{8,"УправлениеДенежнымиСредствами_ПереключитьИнтерфейс",0,4,
+{1,1,
+{"ru","Кассир"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,572,1e2,0,0,1,0,0,0,0},0df95db3-82ca-4ce7-8680-7e20fefe06ad,
+{8,"",0,1,
+{1,0},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,579,1e2,2,0,1,0,0,0,0},8146f374-4e99-4152-ac1d-8bd1df32cf19,
+{8,"Интерфейс_НачальникОтделаПродаж_ПереключитьИнтерфейс",0,1,
+{1,1,
+{"ru","Коммерческий директор"}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,581,1e2,0,0,1,0,0,0,0},bb8d5e34-4aa6-433e-bb80-05882e32eaf4,
+{8,"Интерфейс_СтаршийМенеджер_ПереключитьИнтерфейс",0,1,
+{1,1,
+{"ru","Старший менеджер (продажи)"}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,580,1e2,0,0,1,0,0,0,0},c2f10044-35cf-4ba2-b51c-5bea74692472,
+{8,"Интерфейс_РуководительОтдела_ПереключитьИнтерфейс",0,1,
+{1,1,
+{"ru","Руководитель отдела (продажи)"}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,1201,1e2,0,0,1,0,0,0,0},ca38f5db-cd8e-4449-b240-199f18a56c3f,
+{8,"УправлениеПродажами_ПереключитьИнтерфейс1",0,4,
+{1,1,
+{"ru","Менеджер "}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,567,1e2,0,0,1,0,0,0,0},39787802-9657-461d-a84d-2d0e26b398ca,
+{8,"УправлениеПродажами_ПереключитьИнтерфейс1",0,6,
+{1,1,
+{"ru","Менеджер оператор (продажи)"}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,711,1e2,0,0,1,0,0,0,0},79374eab-9261-436d-96a8-e9bc4d796b4f,
+{8,"Интерфейс_МенеджерРозница_ПереключитьИнтерфейс1",0,2,
+{1,1,
+{"ru","Менеджер НТТ (41 км) Начальник"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,1218,1e2,0,0,1,0,0,0,0},a163ead9-8c6e-4e48-9931-70b0363731cb,
+{8,"Интерфейс_МенеджерРозница_ПереключитьИнтерфейс1",0,1,
+{1,1,
+{"ru","Менеджер НТТ (41 км)"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,1206,1e2,0,0,1,0,0,0,0},071b8026-bc32-458c-8d16-7dff037ff459,
+{8,"Интерфейс_МенеджерНТТ_Савченко_ПереключитьИнтерфейс",0,1,
+{1,1,
+{"ru","Менеджер НТТ (Внешний контрагент)"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,1228,1e2,0,0,1,0,0,0,0},0df95db3-82ca-4ce7-8680-7e20fefe06ad,
+{8,"",0,5,
+{1,0},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,573,1e2,2,0,1,0,0,0,0},601335d6-5111-493c-b875-6b7c019a2879,
+{8,"УправлениеПокупками_ПереключитьИнтерфейс",0,5,
+{1,1,
+{"ru","Начальник отдела закупок"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,582,1e2,0,0,1,0,0,0,0},b81f5ba3-f821-4400-bde4-5b610e98016f,
+{8,"УправлениеПокупками_ПереключитьИнтерфейс",0,5,
+{1,1,
+{"ru","Менеджер закупок старший"}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,704,1e2,0,0,1,0,0,0,0},6522585e-8512-412e-ace1-59445a505b27,
+{8,"УправлениеПокупками_ПереключитьИнтерфейс",0,4,
+{1,1,
+{"ru","Менеджер закупок"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,568,1e2,0,0,1,0,0,0,0},0df95db3-82ca-4ce7-8680-7e20fefe06ad,
+{8,"",0,1,
+{1,0},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,583,1e2,2,0,1,0,0,0,0},e2bf71dc-cd5e-47b9-bbf8-d420cba418df,
+{8,"Интерфейс_МенеджерСкладаСтар_ПереключитьИнтерфейс",0,1,
+{1,1,
+{"ru","Начальник складского комплекса"}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,691,1e2,0,0,1,0,0,0,0},65684ddb-25fe-422e-9de1-2bdef7016a8c,
+{8,"Интерфейс_МенеджерСклада_ПереключитьИнтерфейс",0,1,
+{1,1,
+{"ru","Менеджер склада"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,588,1e2,0,0,1,0,0,0,0},2da00750-dcc8-4e39-a5b9-425dce11ec27,
+{8,"Интерфейс_МенеджерСкладаЛогист_ПереключитьИнтерфейс",0,1,
+{1,1,
+{"ru","Менеджер склада логист"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,1227,1e2,0,0,1,0,0,0,0},0df95db3-82ca-4ce7-8680-7e20fefe06ad,
+{8,"",0,1,
+{1,0},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,578,1e2,2,0,1,0,0,0,0},bdd4ef52-983b-48de-b405-5ee8238316ff,
+{8,"Интерфейс_НачальникОтделаМаркетинга_ПереключитьИнтерфейс",0,1,
+{1,1,
+{"ru","Начальник отдела маркетинга"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,707,1e2,0,0,1,0,0,0,0},0df95db3-82ca-4ce7-8680-7e20fefe06ad,
+{8,"",0,1,
+{1,1,
+{"ru","Действие1"}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,916,1e2,2,0,1,0,0,0,0},3752f63e-e332-44a4-9ada-10e4cb946c50,
+{8,"Интерфейс_CRM_Руководитель_ПереключитьИнтерфейс",0,2,
+{1,1,
+{"ru","Руководитель"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,922,1e2,0,0,1,0,0,0,0},0607babf-4d4a-4ba6-8110-2aceaeee3dd4,
+{8,"Интерфейс_CRM_Менеджер_ПереключитьИнтерфейс",0,2,
+{1,1,
+{"ru","Менеджер"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,923,1e2,0,0,1,0,0,0,0},0df95db3-82ca-4ce7-8680-7e20fefe06ad,
+{8,"",0,2,
+{1,0},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,924,1e2,2,0,1,0,0,0,0},f3a855ab-2bac-4ece-985d-9b3c73c87936,
+{8,"Интерфейс_CRM_РуководительПРОФ_ПереключитьИнтерфейс",0,2,
+{1,1,
+{"ru","Руководитель ПРОФ"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,925,1e2,0,0,1,0,0,0,0},fe75da08-1597-4292-beca-73d6cc64c889,
+{8,"Интерфейс_CRM_МенеджерПРОФ_ПереключитьИнтерфейс",0,2,
+{1,1,
+{"ru","Менеджер ПРОФ"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,926,1e2,0,0,1,0,0,0,0},0df95db3-82ca-4ce7-8680-7e20fefe06ad,
+{8,"",0,4,
+{1,0},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,927,1e2,2,0,1,0,0,0,0},66395c3b-9bd3-4aaf-ba06-599e61d343af,
+{8,"Интерфейс_CRM_Полный_ПереключитьИнтерфейс",0,2,
+{1,1,
+{"ru","CRM (редакция 1.2)"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,928,1e2,0,0,1,0,0,0,0},cfa4591e-5646-4488-ae3c-5ec92de66133,
+{8,"Интерфейс_НачальникОргОтдела_ПереключитьИнтерфейс",0,1,
+{1,1,
+{"ru","Начальник организационного отдела"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,1174,1e2,0,0,1,0,0,0,0},
+{-1,0,
+{0}
+}
+},
+{5,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,1184,0,1,7accf73a-6007-41dd-8f1a-3d58c533dcba,
+{8,"Обработка_КалендарьЗаданийПользователю_ОткрытьОбработку",0,1,
+{1,1,
+{"ru","Календарь заданий пользователю"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,1185,1e2,0,0,1,0,0,0,0},
+{-1,0,
+{0}
+}
+},
+{5,b78f2e80-ec68-11d4-9dcf-0050bae2bc79,50,0,0,
+{-1,0,
+{0}
+}
+},
+{5,b78f2e80-ec68-11d4-9dcf-0050bae2bc79,52,0,11,d0ff52bf-f13f-4bf7-b462-1f3e97c6535d,
+{8,"",0,1,
+{1,1,
+{"ru","Переключить интерфейс"}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,563,1e2,1,0,1,0,0,0,0},f805b610-c405-421b-9717-4448741531eb,
+{8,"Документ_ЖурналРегистрацииИзменений_ОткрытьСписокДокументов",0,1,
+{1,1,
+{"ru","Журнал регистрации изменений"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,701,1e2,0,0,1,0,0,0,0},0df95db3-82ca-4ce7-8680-7e20fefe06ad,
+{8,"",0,3,
+{1,0},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,976,1e2,2,0,1,0,0,0,0},865b1678-1f41-41bb-a8de-aad3256813c6,
+{8,"Обработка_CRM_РабочийСтол_ОткрытьОбработку",0,4,
+{1,1,
+{"ru","Рабочий стол CRM"}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,977,1e2,0,0,1,0,0,0,0},0df95db3-82ca-4ce7-8680-7e20fefe06ad,
+{8,"",0,2,
+{1,0},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,978,1e2,2,0,1,0,0,0,0},e3a65752-db38-4682-8bad-4d8acad9f264,
+{8,"РегистрСведений_CRM_Напоминания_ОткрытьРегистрСведений",0,7,
+{1,1,
+{"ru","Напоминания"}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,979,1e2,0,0,1,0,0,0,0},e4fb5c96-1db8-49e6-b8c9-6a4ba9cc4d7e,
+{8,"Отчет_СписокЗадач_ОткрытьОтчет",0,1,
+{1,1,
+{"ru","Список задач"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,1241,1e2,0,0,1,0,0,0,0},0df95db3-82ca-4ce7-8680-7e20fefe06ad,
+{8,"",0,2,
+{1,0},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,980,1e2,2,0,1,0,0,0,0},12f9947b-af6d-457c-afbb-9931192ce4f0,
+{8,"БазаЗнаний",0,2,
+{1,1,
+{"ru","База знаний"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,1231,1e2,0,3,1,0,0,0,0},35233671-4333-4162-ad4a-b3abc4a1e97c,
+{8,"Обработка_КонтурЭДО453_ОткрытьОбработку",0,1,
+{1,1,
+{"ru","Контур.Диадок версия (4.53) "}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,1275,1e2,0,0,1,0,0,0,0},e3ac5505-4728-4bcb-a5a7-fe4cca06cd13,
+{8,"Обработка_КонтурЭДО460_ОткрытьОбработку",0,1,
+{1,1,
+{"ru","Контур.Диадок версия (4.60) test"}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,1278,1e2,0,0,1,0,0,0,0},
+{-1,0,
+{1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,563,0}
+}
+},
+{5,b78f2e80-ec68-11d4-9dcf-0050bae2bc79,53,0,0,
+{-1,0,
+{0}
+}
+},
+{5,b78f2e80-ec68-11d4-9dcf-0050bae2bc79,54,0,8,37ef3941-5863-453c-a8f2-5eedc7dabd50,
+{8,"Обработка_ПанельФункций_ОткрытьОбработку",0,1,
+{1,1,
+{"ru","Панель функций"}
+},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,244,1e2,0,3,1,0,0,0,0},be472804-03d9-4ae0-ad15-022d2763119e,
+{8,"Обработка_БыстроеОсвоение_ОткрытьОбработку",0,1,
+{1,1,
+{"ru","Быстрое освоение 1С: Управление торговлей"}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,268,1e2,0,0,1,0,0,0,0},b98cbd6c-9476-4701-96c8-1ebe9f54bf36,
+{8,"ОбновлениеИнформационнойБазы_ОткрытьОбработку",0,3,
+{1,1,
+{"ru","Дополнения к описанию"}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,38,1e2,0,0,1,0,0,0,0},0df95db3-82ca-4ce7-8680-7e20fefe06ad,
+{8,"",0,1,
+{1,0},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,251,1e2,2,0,1,0,0,0,0},1ef373e1-5006-4ada-ac70-4c72ee321713,
+{8,"Действие",0,1,
+{1,1,
+{"ru","Стартовый помощник"}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,261,1e2,0,0,1,0,0,0,0},1a393100-8bf6-4b08-be38-0f58f1b74c74,
+{8,"Обработка_УправлениеДополнительнойИнформацией_ОткрытьОбработку",0,5,
+{1,1,
+{"ru","Дополнительная информация"}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,250,1e2,0,0,1,0,0,0,0},0df95db3-82ca-4ce7-8680-7e20fefe06ad,
+{8,"",0,2,
+{1,0},0,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,985,1e2,2,0,1,0,0,0,0},5e81b629-06b4-4b51-b860-d9435b3063bb,
+{8,"ОбновлениеИнформационнойБазы_ОткрытьОбработку",0,4,
+{1,1,
+{"ru","Описание обновлений"}
+},1,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,986,1e2,0,0,1,0,0,0,0},
+{-1,0,
+{0}
+}
+}
+},2,9ca116f6-d116-470b-9612-4ecb6e69aa9c,
+{3,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,1,c65df607-3e0c-499a-9f45-5002f8f7bbed,0,
+{1,1,
+{"ru","Главное меню"}
+},0,1,0},9ca116f6-d116-470b-9612-4ecb6e69aa9c,
+{3,5c07fdc0-a97c-4766-92ef-4bda7652ea9e,1184,b96bd7c2-206e-4bcb-a983-7577a2883540,1,
+{1,1,
+{"ru","ЗаданияПользователю"}
+},0,1,0}
+}

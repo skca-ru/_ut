@@ -1,0 +1,48 @@
+{
+  "name": "OutlookExpress",
+  "name2": {
+    "ru": "Outlook express"
+  },
+  "comment": "",
+  "header": [
+    [
+      "1",
+      [
+        "3",
+        [
+          "0",
+          [
+            "0",
+            "0",
+            "в отдельном файле"
+          ],
+          "\"OutlookExpress\"",
+          [
+            "1",
+            "\"ru\"",
+            "\"Outlook express\""
+          ],
+          "\"\""
+        ]
+      ],
+      "0"
+    ]
+  ],
+  "info": [
+    [
+      "1",
+      [
+        "1",
+        "0",
+        "14",
+        "0"
+      ],
+      [
+        [
+          "##base64:"
+        ]
+      ]
+    ]
+  ],
+  "obj_version": "802"
+}

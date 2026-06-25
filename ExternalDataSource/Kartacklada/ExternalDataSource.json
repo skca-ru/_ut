@@ -1,0 +1,45 @@
+{
+  "name": "Kartacklada",
+  "name2": {
+    "ru": "Kartacklada"
+  },
+  "comment": "Kartacklada",
+  "header": [
+    [
+      "1",
+      [
+        "0",
+        [
+          "0",
+          [
+            "0",
+            [
+              "0",
+              "0",
+              "в отдельном файле"
+            ],
+            "\"Kartacklada\"",
+            [
+              "1",
+              "\"ru\"",
+              "\"Kartacklada\""
+            ],
+            "\"Kartacklada\""
+          ]
+        ],
+        "1a38bfd3-72ab-4eff-8f5f-863112a1680a",
+        "7238c987-4ac8-4e08-bd95-06730f827592",
+        "0a2f3c11-5105-4860-b451-5049229b020a",
+        "62bc88d7-86c3-4e28-a374-cdefd6d06d93"
+      ],
+      "1",
+      [
+        "e3403acd-1c95-421b-87e4-4dfa29d38b52",
+        "2",
+        "98d21916-04d9-44a7-8429-c0bb556dd17f",
+        "bd88ae50-f61e-4756-a097-692ad92c6503"
+      ]
+    ]
+  ],
+  "obj_version": "802"
+}

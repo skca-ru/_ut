@@ -1,0 +1,38 @@
+{
+  "name": "SMS4B",
+  "name2": {
+    "ru": "SMS4B"
+  },
+  "comment": "https://sms4b.ru/webservices/sms.asmx",
+  "header": [
+    [
+      "1",
+      [
+        "2",
+        [
+          "\"https://sms4b.ru/webservices/sms.asmx?WSDL\"",
+          "0"
+        ],
+        [
+          "0",
+          [
+            "0",
+            "0",
+            "в отдельном файле"
+          ],
+          "\"SMS4B\"",
+          [
+            "1",
+            "\"ru\"",
+            "\"SMS4B\""
+          ],
+          "\"https://sms4b.ru/webservices/sms.asmx\""
+        ],
+        "8dd29c77-127c-4b6e-a050-7fa8ece7b321",
+        "328260eb-dae3-43eb-97cc-d7bca8894f6f"
+      ],
+      "0"
+    ]
+  ],
+  "obj_version": "802"
+}

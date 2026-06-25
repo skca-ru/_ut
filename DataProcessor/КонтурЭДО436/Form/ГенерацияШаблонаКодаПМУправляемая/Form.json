@@ -1,0 +1,205 @@
+{
+  "name": "ГенерацияШаблонаКодаПМУправляемая",
+  "name2": {
+    "ru": "Генерация шаблона кода ПМ"
+  },
+  "comment": "",
+  "header": [
+    [
+      "1",
+      [
+        "1",
+        [
+          "0",
+          [
+            "9",
+            [
+              "0",
+              [
+                "0",
+                "0",
+                "в отдельном файле"
+              ],
+              "\"ГенерацияШаблонаКодаПМУправляемая\"",
+              [
+                "1",
+                "\"ru\"",
+                "\"Генерация шаблона кода ПМ\""
+              ],
+              "\"\""
+            ],
+            "0",
+            "1"
+          ],
+          [
+            "0"
+          ]
+        ]
+      ],
+      "0"
+    ]
+  ],
+  "Тип формы": "1",
+  "code_info_obj": "Код в отдельном файле",
+  "form": [
+    [
+      [
+        "2",
+        [
+          "28",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "00000000-0000-0000-0000-000000000000",
+          "1",
+          [
+            "1",
+            "1",
+            [
+              "\"ru\"",
+              "\"Генерация шаблона кода ПМ\""
+            ]
+          ],
+          "0",
+          "0",
+          "1",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          [
+            "3",
+            "3699f6a3-9a2a-4c82-a775-6ff4824a08ca",
+            "\"ОбработкаОповещения\"",
+            "3ccc650e-f631-4cae-8e33-3eaac610b5f9",
+            "\"ПриОткрытии\"",
+            "9f2e5ddb-3492-4f5d-8f0d-416b8d1d5c5b",
+            "\"ПриСозданииНаСервере\""
+          ],
+          [
+            "0"
+          ],
+          "1",
+          [
+            "17",
+            [
+              "-1",
+              "02023637-7868-4a5f-8576-835a76e0c9ba"
+            ],
+            "0",
+            "0",
+            "1",
+            [
+              "0",
+              [
+                "0",
+                [
+                  "\"B\"",
+                  "1"
+                ],
+                "0"
+              ]
+            ],
+            "9",
+            "\"ФормаКоманднаяПанель\"",
+            [
+              "1",
+              "0"
+            ],
+            [
+              "1",
+              "0"
+            ],
+            "0",
+            "1",
+            "0",
+            "0",
+            "0",
+            "2",
+            "2",
+            [
+              "3",
+              "4",
+              [
+                "0"
+              ]
+            ],
+            [
+              "6",
+              "3",
+              "0",
+              "1"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ],
+            "1",
+            [
+              "0",
+              "0",
+              "1"
+            ],
+            "0",
+            "1"
+          ],
+          "Дочерние элементы отдельно",
+          "\"\"",
+          "\"\"",
+          "0"
+        ],
+        "Код в отдельном файле",
+        [
+          "4",
+          "Дочерние элементы отдельно",
+          "0",
+          "1",
+          "\"ДеревоСобытий.ЭтоГруппа\"",
+          "\"ДеревоСобытий.ЭтоГруппа\"",
+          [
+            "2",
+            [
+              "6"
+            ],
+            [
+              "6"
+            ]
+          ],
+          [
+            "1",
+            [
+              "6"
+            ]
+          ],
+          [
+            "#base64:77u/PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4NCjxTZXR0aW5ncyB4bWxucz0iaHR0cDovL3Y4LjFjLnJ1LzguMS9kYXRhLWNvbXBvc2l0aW9uLXN5c3RlbS9zZXR0aW5ncyIgeG1sbnM6ZGNzY29yPSJodHRwOi8vdjguMWMucnUvOC4xL2RhdGEtY29tcG9zaXRpb24tc3lzdGVtL2NvcmUiIHhtbG5zOnN0eWxlPSJodHRwOi8vdjguMWMucnUvOC4xL2RhdGEvdWkvc3R5bGUiIHhtbG5zOnN5cz0iaHR0cDovL3Y4LjFjLnJ1LzguMS9kYXRhL3VpL2ZvbnRzL3N5c3RlbSIgeG1sbnM6djg9Imh0dHA6Ly92OC4xYy5ydS84LjEvZGF0YS9jb3JlIiB4bWxuczp2OHVpPSJodHRwOi8vdjguMWMucnUvOC4xL2RhdGEvdWkiIHhtbG5zOndlYj0iaHR0cDovL3Y4LjFjLnJ1LzguMS9kYXRhL3VpL2NvbG9ycy93ZWIiIHhtbG5zOndpbj0iaHR0cDovL3Y4LjFjLnJ1LzguMS9kYXRhL3VpL2NvbG9ycy93aW5kb3dzIiB4bWxuczp4cz0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEiIHhtbG5zOnhzaT0iaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiPg0KCTxjb25kaXRpb25hbEFwcGVhcmFuY2U+DQoJCTxpdGVtPg0KCQkJPHNlbGVjdGlvbj4NCgkJCQk8aXRlbT4NCgkJCQkJPGZpZWxkPtCU0LXRgNC10LLQvtCh0L7QsdGL0YLQuNC5PC9maWVsZD4NCgkJCQk8L2l0ZW0+DQoJCQk8L3NlbGVjdGlvbj4NCgkJCTxmaWx0ZXI+DQoJCQkJPGl0ZW0geHNpOnR5cGU9IkZpbHRlckl0ZW1Db21wYXJpc29uIj4NCgkJCQkJPGxlZnQgeHNpOnR5cGU9ImRjc2NvcjpGaWVsZCI+0JTQtdGA0LXQstC+0KHQvtCx0YvRgtC40Lku0K3RgtC+0JPRgNGD0L/Qv9CwPC9sZWZ0Pg0KCQkJCQk8Y29tcGFyaXNvblR5cGU+RXF1YWw8L2NvbXBhcmlzb25UeXBlPg0KCQkJCQk8cmlnaHQgeHNpOnR5cGU9InhzOmJvb2xlYW4iPnRydWU8L3JpZ2h0Pg0KCQkJCTwvaXRlbT4NCgkJCTwvZmlsdGVyPg0KCQkJPGFwcGVhcmFuY2U+DQoJCQkJPGRjc2NvcjppdGVtIHhzaTp0eXBlPSJTZXR0aW5nc1BhcmFtZXRlclZhbHVlIj4NCgkJCQkJPGRjc2NvcjpwYXJhbWV0ZXI+0KbQstC10YLQpNC+0L3QsDwvZGNzY29yOnBhcmFtZXRlcj4NCgkJCQkJPGRjc2Nvcjp2YWx1ZSB4c2k6dHlwZT0idjh1aTpDb2xvciI+c3R5bGU6UmVwb3J0SGVhZGVyQmFja0NvbG9yPC9kY3Njb3I6dmFsdWU+DQoJCQkJPC9kY3Njb3I6aXRlbT4NCgkJCQk8ZGNzY29yOml0ZW0geHNpOnR5cGU9IlNldHRpbmdzUGFyYW1ldGVyVmFsdWUiPg0KCQkJCQk8ZGNzY29yOnBhcmFtZXRlcj7QqNGA0LjRhNGCPC9kY3Njb3I6cGFyYW1ldGVyPg0KCQkJCQk8ZGNzY29yOnZhbHVlIHhzaTp0eXBlPSJ2OHVpOkZvbnQiIHJlZj0ic3lzOkRlZmF1bHRHVUlGb250IiBib2xkPSJ0cnVlIiBpdGFsaWM9ImZhbHNlIiB1bmRlcmxpbmU9ImZhbHNlIiBzdHJpa2VvdXQ9ImZhbHNlIiBraW5kPSJXaW5kb3dzRm9udCIvPg0KCQkJCTwvZGNzY29yOml0ZW0+DQoJCQk8L2FwcGVhcmFuY2U+DQoJCTwvaXRlbT4NCgk8L2NvbmRpdGlvbmFsQXBwZWFyYW5jZT4NCjwvU2V0dGluZ3M+"
+          ]
+        ],
+        [
+          "0",
+          "Дочерние элементы отдельно"
+        ],
+        [
+          "0",
+          "Дочерние элементы отдельно"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ]
+    ]
+  ],
+  "Версия элементов формы": "1",
+  "obj_version": "9"
+}

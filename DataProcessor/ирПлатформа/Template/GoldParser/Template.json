@@ -1,0 +1,34 @@
+{
+  "type": "base64",
+  "header": [
+    [
+      "1",
+      [
+        "2",
+        "1",
+        [
+          "0",
+          [
+            "0",
+            "0",
+            "в отдельном файле"
+          ],
+          "\"GoldParser\"",
+          [
+            "1",
+            "\"ru\"",
+            "\"Gold parser\""
+          ],
+          "\"\""
+        ]
+      ],
+      "0"
+    ]
+  ],
+  "name": "GoldParser",
+  "name2": {
+    "ru": "Gold parser"
+  },
+  "comment": "",
+  "obj_version": "2"
+}
